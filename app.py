@@ -3,7 +3,7 @@ import streamlit as st
 from sklearn.linear_model import LinearRegression
 
 # Cargar y preparar los datos
-df = pd.read_csv("energia_eolica_final.csv")
+df = pd.read_csv("Energia_eolica_final.csv")
 df = df.dropna()
 
 X = df[["Velocidad_Viento_ms", "Temperatura_Ambiente_C",
